@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="All badges">
+  <defs>
+    <clipPath id="card"><rect width="1280" height="400" rx="28"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfcff"/>
+      <stop offset="1" stop-color="#f3f0ff"/>
+    </linearGradient>
+    <linearGradient id="hexg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b8cf3"/>
+      <stop offset="1" stop-color="#3462d3"/>
+    </linearGradient>
+    <linearGradient id="hseg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#f2a521"/>
+    </linearGradient>
+    <filter id="tile" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#5b6394" flood-opacity="0.16"/>
+    </filter>
+    <radialGradient id="g0">
+      <stop offset="0" stop-color="#5b8cf3" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#5b8cf3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g1">
+      <stop offset="0" stop-color="#f5b23c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f5b23c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2">
+      <stop offset="0" stop-color="#8b7cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8b7cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3">
+      <stop offset="0" stop-color="#3ccf78" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3ccf78" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g4">
+      <stop offset="0" stop-color="#f5c242" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f5c242" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="400" fill="url(#bg)"/>
+    <circle cx="60" cy="40" r="200" fill="#bcd4ff" fill-opacity="0.35"/>
+    <circle cx="1240" cy="60" r="210" fill="#ffe08a" fill-opacity="0.3"/>
+    <circle cx="1180" cy="430" r="190" fill="#9fe8bd" fill-opacity="0.3"/>
+    <circle cx="120" cy="440" r="180" fill="#ffc6ea" fill-opacity="0.35"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1278.5" height="398.5" rx="27.5" fill="none" stroke="#dbe2f5" stroke-width="1.5"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="640" y="56" font-size="16" font-weight="700" letter-spacing="5" fill="#5b6394">DISCORD BADGES  ·  CLIENT-SIDE ONLY</text>
+    <text x="640" y="114" font-size="54" font-weight="900" letter-spacing="2" fill="#0f1330">ALL BADGES</text>
+  </g>
+
+  <circle cx="260" cy="221" r="105" fill="url(#g0)"/>
+  <rect x="185" y="146" width="150" height="150" rx="30" fill="#ffffff" stroke="#e3e8f7" stroke-width="1.5" filter="url(#tile)"/>
+  <g transform="translate(155 137) scale(0.42)">
+      <polygon points="360,200 305,295.3 195,295.3 140,200 195,104.7 305,104.7" fill="url(#hexg)" stroke="url(#hexg)" stroke-width="20" stroke-linejoin="round"/>
+      <g fill="none" stroke="#111842" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="220,163 186,200 220,237"/>
+        <polyline points="280,163 314,200 280,237"/>
+        <line x1="263" y1="152" x2="237" y2="248"/>
+      </g>
+  </g>
+  <text x="260" y="330" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#4e5370">Early Developer</text>
+
+  <circle cx="450" cy="221" r="105" fill="url(#g1)"/>
+  <rect x="375" y="146" width="150" height="150" rx="30" fill="#ffffff" stroke="#e3e8f7" stroke-width="1.5" filter="url(#tile)"/>
+  <g transform="translate(345 142) scale(0.42)">
+      <polygon points="125,152 195,164 250,220 305,164 375,152 300,254 250,302 200,254" fill="url(#hseg)" stroke="url(#hseg)" stroke-width="12" stroke-linejoin="round"/>
+      <polygon points="250,74 258.2,96.7 282.3,97.5 263.3,112.3 270,135.5 250,122 230,135.5 236.7,112.3 217.7,97.5 241.8,96.7" fill="url(#hseg)" stroke="url(#hseg)" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <text x="450" y="330" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#4e5370">HypeSquad Events</text>
+
+  <circle cx="640" cy="221" r="105" fill="url(#g2)"/>
+  <rect x="565" y="146" width="150" height="150" rx="30" fill="#ffffff" stroke="#e3e8f7" stroke-width="1.5" filter="url(#tile)"/>
+  <g transform="translate(522.1 137.4) scale(0.44)">
+      <path d="M150,215 C150,140 205,105 262,105 C320,105 360,145 360,205 L360,240 C360,262 344,276 322,276 L188,276 C166,276 150,260 150,240 Z" fill="#f8f9ff" stroke="#c9d1f2" stroke-width="4"/>
+      <path d="M205,122 C232,110 292,108 328,132" fill="none" stroke="#5b7cfa" stroke-width="14" stroke-linecap="round"/>
+      <rect x="172" y="166" width="156" height="64" rx="32" fill="#2b3a8f"/>
+      <rect x="188" y="178" width="62" height="12" rx="6" fill="#8fa6ff" fill-opacity="0.75"/>
+      <circle cx="356" cy="222" r="30" fill="#5b7cfa"/>
+      <circle cx="356" cy="222" r="13" fill="#ff7ac8"/>
+  </g>
+  <text x="640" y="330" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#4e5370">Early Supporter</text>
+
+  <circle cx="830" cy="221" r="105" fill="url(#g3)"/>
+  <rect x="755" y="146" width="150" height="150" rx="30" fill="#ffffff" stroke="#e3e8f7" stroke-width="1.5" filter="url(#tile)"/>
+  <g transform="translate(709 130.8) scale(0.48)">
+      <g transform="rotate(40 285 150)">
+        <line x1="285" y1="222" x2="285" y2="330" stroke="#a8e6bc" stroke-width="26" stroke-linecap="round"/>
+        <ellipse cx="285" cy="150" rx="60" ry="80" fill="#23a55a"/>
+        <path d="M285,70 A60,80 0 0 0 285,230 Z" fill="#9fe3b3"/>
+      </g>
+  </g>
+  <text x="830" y="330" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#4e5370">Bug Hunter</text>
+
+  <circle cx="1020" cy="221" r="105" fill="url(#g4)"/>
+  <rect x="945" y="146" width="150" height="150" rx="30" fill="#ffffff" stroke="#e3e8f7" stroke-width="1.5" filter="url(#tile)"/>
+  <g transform="translate(899 130.8) scale(0.48)">
+      <g transform="rotate(40 285 150)">
+        <line x1="285" y1="222" x2="285" y2="330" stroke="#ffe7a3" stroke-width="26" stroke-linecap="round"/>
+        <ellipse cx="285" cy="150" rx="60" ry="80" fill="#f2a516"/>
+        <path d="M285,70 A60,80 0 0 0 285,230 Z" fill="#ffd866"/>
+      </g>
+  </g>
+  <text x="1020" y="330" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#4e5370">Gold Bug Hunter</text>
+</svg>
